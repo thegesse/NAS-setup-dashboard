@@ -20,7 +20,7 @@ After downloading the source and installing the prerequisites for your system, y
   ./install-linux.sh
   ```
 
-- Windows PowerShell: there is no `chmod` step. Run the script with a process-scoped execution-policy bypass:
+- Windows PowerShell: Run the script with a process-scoped execution-policy bypass:
 
   ```powershell
   powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-windows.ps1
