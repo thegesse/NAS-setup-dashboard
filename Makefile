@@ -8,6 +8,7 @@ LDLIBS := $(shell pkg-config --libs $(PKGS))
 ifeq ($(OS),Windows_NT)
 TARGET := main.exe
 RUN_TARGET := ./main.exe
+LDLIBS += -lws2_32
 else
 TARGET := main
 RUN_TARGET := ./main
