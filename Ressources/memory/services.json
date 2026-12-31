@@ -1,0 +1,196 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "name": "homarr",
+      "tags": [
+        "dashboard"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/homarr-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "2",
+      "name": "beszel",
+      "tags": [
+        "monitoring"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/beszel-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "3",
+      "name": "uptime_kuma",
+      "tags": [
+        "monitoring",
+        "uptime"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/uptime-kuma-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "4",
+      "name": "dockhand",
+      "tags": [
+        "container-management"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/dockhand-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "5",
+      "name": "navidrome",
+      "tags": [
+        "media",
+        "music"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/navidrome-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "6",
+      "name": "nextcloud",
+      "tags": [
+        "file-sync",
+        "productivity"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/nextcloud-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "7",
+      "name": "jellyfin",
+      "tags": [
+        "media",
+        "video"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/jellyfin-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "8",
+      "name": "tailscale",
+      "tags": [
+        "networking",
+        "remote-access"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/tailscale-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "9",
+      "name": "caddy",
+      "tags": [
+        "networking",
+        "reverse-proxy"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/caddy-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "10",
+      "name": "vaultwarden",
+      "tags": [
+        "security",
+        "password-manager"
+      ],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/vaultwarden-nas.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    },
+    {
+      "id": "11",
+      "name": "deletescript",
+      "tags": [],
+      "scripts": [
+        {
+          "type": "bash",
+          "path": "Ressources/scripts/delete_service.sh"
+        }
+      ],
+      "health_check": {
+        "type": "http",
+        "timeout_ms": 5000
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# C build output
+/main
+/main.exe
+/*.o
+/*.d
+/Api/**/*.o
+/Api/**/*.d
+/utils/**/*.o
+/utils/**/*.d
+
+# Frontend dependencies and production build
+/Ui/server-guide-ui/node_modules/
+/Ui/server-guide-ui/dist/
+
+# Per-computer editor settings
+/.vscode/
+
+# Runtime user state
+/Ressources/user/profile.json
+/Ressources/user/profile.json.tmp

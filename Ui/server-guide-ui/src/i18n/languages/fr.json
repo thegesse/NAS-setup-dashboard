@@ -1,0 +1,156 @@
+{
+  "navigation": {
+    "label": "Navigation principale",
+    "home": "Accueil",
+    "install": "Installer des services",
+    "dashboard": "Tableau de bord",
+    "logs": "Journaux du backend",
+    "documentation": "Documentation",
+    "backendOnline": "API en ligne",
+    "backendOffline": "API hors ligne",
+    "language": "Langue"
+  },
+  "common": {
+    "loading": "Chargement…",
+    "refresh": "Actualiser"
+  },
+  "footer": {
+    "contact": "Contact",
+    "links": "Liens du projet",
+    "github": "Profil GitHub",
+    "repository": "Dépôt du projet"
+  },
+  "connection": {
+    "title": "Connexion au NAS",
+    "help": "Saisissez l’adresse SSH de votre Ubuntu Server. Utilisez une clé SSH qui fonctionne déjà depuis cet ordinateur.",
+    "serverUrl": "Adresse SSH du serveur",
+    "check": "Tester SSH",
+    "checking": "Test en cours…",
+    "save": "Enregistrer le serveur",
+    "saving": "Enregistrement…",
+    "checkSuccess": "La connexion SSH a réussi.",
+    "saveSuccess": "L’adresse du serveur a été enregistrée.",
+    "currentTarget": "Serveur lié : {{target}}"
+  },
+  "home": {
+    "eyebrow": "Guide du homelab NAS",
+    "title": "Créez un serveur domestique à votre rythme",
+    "intro": "Un homelab permet d’apprendre Linux, de conserver ses fichiers, de diffuser des médias et d’héberger des services pour son foyer. Commencez simplement et ajoutez des services selon vos besoins.",
+    "openInstall": "Voir les services disponibles",
+    "hardwareTitle": "Choisir un ordinateur",
+    "hardwareIntro": "Pour plusieurs services légers, un bon point de départ est un ordinateur 64 bits avec :",
+    "hardwareCpu": "Un processeur récent de 2 à 4 cœurs. Davantage de cœurs aide lorsque plusieurs services ou tâches multimédias fonctionnent ensemble.",
+    "hardwareMemory": "8 Go de RAM offrent une base confortable ; 4 Go peuvent suffire pour une petite installation.",
+    "hardwareStorage": "Un SSD pour Ubuntu Server et les données des applications, avec un disque séparé pour les fichiers et médias si besoin.",
+    "hardwareNetwork": "L’Ethernet gigabit est préférable pour un serveur. Le Wi-Fi peut convenir si un câble est difficile à installer.",
+    "oldHardware": "Un ancien ordinateur de bureau, un portable ou un Raspberry Pi peut aussi convenir. Vérifiez que les services choisis prennent en charge son architecture. Pour un Raspberry Pi, un SSD est généralement préférable à une carte microSD comme disque serveur.",
+    "ubuntuTitle": "Installer Ubuntu Server",
+    "ubuntuStep1": "Téléchargez l’image Ubuntu Server LTS depuis le site officiel d’Ubuntu.",
+    "ubuntuStep2": "Écrivez l’image sur une clé USB avec un outil fiable, puis démarrez le serveur depuis cette clé.",
+    "ubuntuStep3": "Suivez l’installation, créez votre utilisateur, configurez le réseau et sélectionnez OpenSSH Server si l’option est proposée.",
+    "ubuntuStep4": "Après l’installation, retirez la clé USB et redémarrez. Mettez le système à jour avant d’installer des services.",
+    "networkTitle": "Relier le serveur au routeur et utiliser SSH",
+    "networkText": "Reliez le serveur au routeur par Ethernet si possible. Pour le Wi-Fi, choisissez votre réseau pendant l’installation ou configurez-le dans Ubuntu Server. Réservez l’adresse DHCP du serveur dans le routeur afin qu’elle reste stable. Testez ensuite SSH depuis votre ordinateur :",
+    "sshKeyText": "Créez une paire de clés sur votre ordinateur. Gardez la clé privée sur celui-ci et ne la partagez jamais :",
+    "sshCopyText": "Sous Linux, copiez la clé publique sur le serveur avec cette commande. Sous Windows, utilisez OpenSSH et ajoutez la clé publique au fichier authorized_keys de l’utilisateur du serveur si ssh-copy-id n’est pas disponible :",
+    "servicesTitle": "Choisir des services utiles",
+    "servicesText": "Docker Compose est une méthode courante pour définir et lancer un service avec ses paramètres et son stockage. Vérifiez les besoins en espace, les sauvegardes, les mises à jour et l’exposition réseau avant l’installation.",
+    "servicesExamples": "Exemples : Homarr comme page d’accueil, Jellyfin pour la vidéo, Navidrome pour la musique, Nextcloud pour synchroniser des fichiers, Uptime Kuma pour vérifier la disponibilité, Caddy comme proxy inverse, Tailscale pour un accès privé à distance et Vaultwarden pour les mots de passe.",
+    "tipsTitle": "Bonnes habitudes",
+    "tipBackups": "Gardez au moins une sauvegarde séparée des données importantes et testez sa restauration.",
+    "tipUpdates": "Installez régulièrement les mises à jour d’Ubuntu et des services ; consultez les notes pour les changements majeurs.",
+    "tipSecurity": "Utilisez des mots de passe uniques, des clés SSH et un pare-feu. Évitez d’exposer directement les pages d’administration sur Internet.",
+    "tipPower": "Un onduleur peut protéger les fichiers et maintenir les services lors d’une coupure de courant."
+  },
+  "install": {
+    "eyebrow": "Catalogue de services",
+    "title": "Installer des services",
+    "intro": "Les services sont chargés depuis le catalogue du backend. Liez un serveur pour activer les installateurs qui ont un script configuré.",
+    "empty": "Aucun service n’est disponible dans le catalogue.",
+    "categories": "Catégories de services",
+    "accessLabel": "Accès :",
+    "descriptionMissing": "La description de ce service n’a pas encore été ajoutée.",
+    "accessMissing": "Les informations d’accès de ce service n’ont pas encore été ajoutées.",
+    "notConfigured": "Aucun installateur n’est encore configuré pour ce service.",
+    "installButton": "Installer",
+    "installing": "Installation…",
+    "installed": "Installé",
+    "showDetails": "Détails de configuration",
+    "hideDetails": "Masquer les détails",
+    "loadingDetails": "Chargement des détails…",
+    "scriptTypes": "Types de scripts configurés :",
+    "noScripts": "aucun",
+    "healthMethod": "Méthode de vérification :",
+    "notConfiguredShort": "non configurée",
+    "confirm": "Installer {{service}} sur {{target}} ? Le script configuré sera exécuté sur ce serveur."
+  },
+  "dashboard": {
+    "eyebrow": "Vue du serveur",
+    "title": "Tableau de bord",
+    "intro": "Les services enregistrés comme installés sur votre serveur lié apparaîtront ici.",
+    "notLinked": "Aucun serveur lié",
+    "linkPrompt": "Enregistrez une adresse SSH pour afficher les services enregistrés pour ce serveur.",
+    "serverServices": "Services installés",
+    "noServices": "Aucun service installé n’est encore enregistré pour ce serveur.",
+    "removeService": "Désinstaller",
+    "removing": "Désinstallation…",
+    "confirmRemove": "Désinstaller {{service}} de {{target}} ? Le script de suppression configuré sera exécuté via SSH."
+  },
+  "logs": {
+    "eyebrow": "Vue développeur",
+    "title": "Journaux du backend",
+    "description": "Une vue en lecture seule, au style terminal, de la sortie des scripts d’installation et de désinstallation capturée par le backend C. Elle s’actualise automatiquement.",
+    "terminalLabel": "Sortie des services",
+    "live": "ACTIF",
+    "offline": "HORS LIGNE",
+    "waiting": "En attente de la sortie d’un script d’installation ou de désinstallation…",
+    "note": "Jusqu’à 100 lignes récentes de sortie de script. Lignes affichées : {{count}}."
+  },
+  "health": {
+    "urlLabel": "URL du service",
+    "check": "Vérifier l’état",
+    "checking": "Vérification…"
+  },
+  "services": {
+    "homarr": {
+      "description": "Un tableau de bord pour organiser les liens et les informations de vos services auto-hébergés.",
+      "access": "Ouvrez Homarr sur votre réseau domestique : http://<adresse-nas>:7575"
+    },
+    "beszel": {
+      "description": "Un tableau de bord léger pour surveiller les ressources du serveur et des conteneurs.",
+      "access": "Ouvrez le Hub Beszel sur votre réseau domestique : http://<adresse-nas>:8090"
+    },
+    "uptime_kuma": {
+      "description": "Un outil de surveillance qui vérifie la disponibilité de sites web et de services réseau.",
+      "access": "Ouvrez Uptime Kuma sur votre réseau domestique : http://<adresse-nas>:3001"
+    },
+    "dockhand": {
+      "description": "Une interface web pour gérer les conteneurs Docker et les ressources associées.",
+      "access": "Ouvrez Dockhand sur votre réseau domestique : http://<adresse-nas>:3000"
+    },
+    "navidrome": {
+      "description": "Un serveur musical qui diffuse votre bibliothèque dans un navigateur ou une application compatible.",
+      "access": "Ouvrez Navidrome sur votre réseau domestique : http://<adresse-nas>:4533. Placez la musique dans /srv/media/music sur le NAS."
+    },
+    "nextcloud": {
+      "description": "Une plateforme auto-hébergée de stockage, synchronisation de fichiers et collaboration.",
+      "access": "Ouvrez la page de configuration Nextcloud sur votre réseau domestique : http://<adresse-nas>:8080"
+    },
+    "jellyfin": {
+      "description": "Un serveur multimédia pour organiser et diffuser votre bibliothèque vidéo et audio.",
+      "access": "Ouvrez Jellyfin sur votre réseau domestique : http://<adresse-nas>:8096. Placez les médias dans /srv/media sur le NAS."
+    },
+    "tailscale": {
+      "description": "Un réseau privé permettant de relier votre serveur et vos appareils autorisés à distance.",
+      "access": "Tailscale n’a pas de page web ici. Pour un autre service, utilisez http://<ip-tailscale-nas>:<port-service>, par exemple http://100.x.y.z:8096."
+    },
+    "caddy": {
+      "description": "Un serveur web et proxy inverse qui dirige les requêtes vers les services de votre réseau.",
+      "access": "La page de départ est sur http://<adresse-nas> au port 80. Après configuration du domaine et du proxy, ouvrez https://<votre-domaine>."
+    },
+    "vaultwarden": {
+      "description": "Un serveur de gestion de mots de passe communautaire compatible avec de nombreux clients Bitwarden.",
+      "access": "Pour un essai sur un réseau local de confiance, ouvrez http://<adresse-nas>:8222. Configurez HTTPS avant les clients web ou mobiles."
+    }
+  }
+}

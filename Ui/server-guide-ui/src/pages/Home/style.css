@@ -1,0 +1,29 @@
+.home-page {
+	max-width: 760px;
+}
+
+.home-page .page-intro {
+	padding: 1.5rem 0 2rem;
+}
+
+.home-page .guide-section {
+	padding: 1.5rem 0;
+	border-top: 1px solid var(--border);
+}
+
+.home-page ul,
+.home-page ol {
+	padding-left: 1.4rem;
+}
+
+.home-page li + li {
+	margin-top: 0.55rem;
+}
+
+.home-page pre {
+	overflow-x: auto;
+	padding: 0.8rem 1rem;
+	background: var(--surface-muted);
+	border: 1px solid var(--border);
+	border-radius: 4px;
+}

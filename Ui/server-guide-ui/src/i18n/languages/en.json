@@ -1,0 +1,156 @@
+{
+  "navigation": {
+    "label": "Main navigation",
+    "home": "Home",
+    "install": "Install services",
+    "dashboard": "Dashboard",
+    "logs": "Backend logs",
+    "documentation": "Documentation",
+    "backendOnline": "API online",
+    "backendOffline": "API offline",
+    "language": "Language"
+  },
+  "common": {
+    "loading": "Loading…",
+    "refresh": "Refresh"
+  },
+  "footer": {
+    "contact": "Contact",
+    "links": "Project links",
+    "github": "GitHub profile",
+    "repository": "Project repository"
+  },
+  "connection": {
+    "title": "NAS connection",
+    "help": "Enter the SSH address for your Ubuntu Server. Use an SSH key that already works from this computer.",
+    "serverUrl": "Server SSH address",
+    "check": "Check SSH",
+    "checking": "Checking…",
+    "save": "Save server",
+    "saving": "Saving…",
+    "checkSuccess": "SSH connection succeeded.",
+    "saveSuccess": "Server address saved.",
+    "currentTarget": "Linked server: {{target}}"
+  },
+  "home": {
+    "eyebrow": "NAS homelab guide",
+    "title": "Build a home server at your own pace",
+    "intro": "A homelab can be a useful place to learn Linux, keep your files, stream media, and run services for your household. Start small and add services when you have a clear need.",
+    "openInstall": "View available services",
+    "hardwareTitle": "Choose a computer",
+    "hardwareIntro": "A practical starting point for several lightweight services is a 64-bit computer with:",
+    "hardwareCpu": "A recent 2–4 core processor. More cores help when several services or media tasks run at once.",
+    "hardwareMemory": "8 GB RAM is a comfortable starting point; 4 GB can work for a small setup.",
+    "hardwareStorage": "An SSD for Ubuntu Server and application data, plus separate storage for files and media as needed.",
+    "hardwareNetwork": "Gigabit Ethernet is preferred for a server. Wi-Fi can work when a cable is not practical.",
+    "oldHardware": "An older desktop, laptop, or Raspberry Pi can also work. Check that the services you want support its CPU architecture. A Raspberry Pi with an SSD is usually a better server disk setup than relying on a microSD card.",
+    "ubuntuTitle": "Install Ubuntu Server",
+    "ubuntuStep1": "Download the Ubuntu Server LTS image from Ubuntu’s official website.",
+    "ubuntuStep2": "Write the image to a USB drive with a trusted imaging tool, then boot the server from that drive.",
+    "ubuntuStep3": "Follow the installer, create your user, configure networking, and select OpenSSH Server when offered.",
+    "ubuntuStep4": "After installation, remove the USB drive and reboot. Keep the system updated before installing services.",
+    "networkTitle": "Connect it to your router and use SSH",
+    "networkText": "Connect the server to your router with Ethernet when possible. For Wi-Fi, select your network during setup or configure it in Ubuntu Server. Reserve the server’s DHCP address in your router so it keeps the same local address. Then test SSH from your computer:",
+    "sshKeyText": "Create a key pair on your computer. Keep the private key there and never share it:",
+    "sshCopyText": "On Linux, copy the public key to the server with this command. On Windows, use OpenSSH and add the public key to the server user’s authorized_keys file if ssh-copy-id is unavailable:",
+    "servicesTitle": "Pick services that solve a problem",
+    "servicesText": "Docker Compose is a common way to define and run a service with its settings and storage. Check each service’s storage needs, backup options, update process, and network exposure before installing it.",
+    "servicesExamples": "Examples include Homarr for a home page, Jellyfin for video, Navidrome for music, Nextcloud for file sync, Uptime Kuma for availability checks, Caddy for reverse proxying, Tailscale for private remote access, and Vaultwarden for password management.",
+    "tipsTitle": "Useful habits",
+    "tipBackups": "Keep at least one separate backup of important data and test that you can restore it.",
+    "tipUpdates": "Apply Ubuntu and service updates regularly, and read release notes for major changes.",
+    "tipSecurity": "Use unique passwords, SSH keys, a firewall, and avoid exposing admin pages directly to the internet.",
+    "tipPower": "Use a UPS if an unexpected power cut could damage files or interrupt important services."
+  },
+  "install": {
+    "eyebrow": "Service catalog",
+    "title": "Install services",
+    "intro": "Services are loaded from the backend catalog. Connect a server to enable installers that have a script configured.",
+    "empty": "No services are available in the catalog.",
+    "categories": "Service categories",
+    "accessLabel": "How to access it:",
+    "descriptionMissing": "A description has not been added for this service yet.",
+    "accessMissing": "Access details have not been added for this service yet.",
+    "notConfigured": "An installer has not been configured for this service yet.",
+    "installButton": "Install",
+    "installing": "Installing…",
+    "installed": "Installed",
+    "showDetails": "Service setup details",
+    "hideDetails": "Hide setup details",
+    "loadingDetails": "Loading details…",
+    "scriptTypes": "Configured script types:",
+    "noScripts": "none",
+    "healthMethod": "Health check method:",
+    "notConfiguredShort": "not configured",
+    "confirm": "Install {{service}} on {{target}}? The configured script will run on that server."
+  },
+  "dashboard": {
+    "eyebrow": "Server overview",
+    "title": "Dashboard",
+    "intro": "Services recorded as installed on your linked server appear here.",
+    "notLinked": "No server linked",
+    "linkPrompt": "Save an SSH address to see services recorded for that server.",
+    "serverServices": "Installed services",
+    "noServices": "No installed services are recorded for this server yet.",
+    "removeService": "Uninstall",
+    "removing": "Uninstalling…",
+    "confirmRemove": "Uninstall {{service}} from {{target}}? This runs its configured removal script over SSH."
+  },
+  "logs": {
+    "eyebrow": "Developer view",
+    "title": "Backend logs",
+    "description": "A read-only terminal-style view of installer and uninstaller output captured by the C backend. It refreshes automatically.",
+    "terminalLabel": "Service setup output",
+    "live": "LIVE",
+    "offline": "OFFLINE",
+    "waiting": "Waiting for installer or uninstaller output…",
+    "note": "Showing up to 100 recent script output lines. Current entries: {{count}}."
+  },
+  "health": {
+    "urlLabel": "Service URL",
+    "check": "Check health",
+    "checking": "Checking…"
+  },
+  "services": {
+    "homarr": {
+      "description": "A home dashboard for organizing links and information about your self-hosted services.",
+      "access": "Open Homarr on your home network: http://<nas-address>:7575"
+    },
+    "beszel": {
+      "description": "A lightweight monitoring dashboard for server and container metrics.",
+      "access": "Open the Beszel Hub on your home network: http://<nas-address>:8090"
+    },
+    "uptime_kuma": {
+      "description": "A status monitor that checks whether websites and network services are reachable.",
+      "access": "Open Uptime Kuma on your home network: http://<nas-address>:3001"
+    },
+    "dockhand": {
+      "description": "A web interface for managing Docker containers and related resources.",
+      "access": "Open Dockhand on your home network: http://<nas-address>:3000"
+    },
+    "navidrome": {
+      "description": "A music server that streams your library to a browser or compatible music app.",
+      "access": "Open Navidrome on your home network: http://<nas-address>:4533. Music files go under /srv/media/music on the NAS."
+    },
+    "nextcloud": {
+      "description": "A self-hosted platform for file storage, synchronization, and collaboration.",
+      "access": "Open the Nextcloud setup page on your home network: http://<nas-address>:8080"
+    },
+    "jellyfin": {
+      "description": "A media server for organizing and streaming your video and audio library.",
+      "access": "Open Jellyfin on your home network: http://<nas-address>:8096. Media files go under /srv/media on the NAS."
+    },
+    "tailscale": {
+      "description": "A private network that can connect your server and approved devices remotely.",
+      "access": "Tailscale has no web page here. For another service, use http://<nas-tailscale-ip>:<service-port>, for example http://100.x.y.z:8096."
+    },
+    "caddy": {
+      "description": "A web server and reverse proxy that can route requests to services on your network.",
+      "access": "The starter page is http://<nas-address> on port 80. After configuring a domain and proxy rule, open https://<your-domain>."
+    },
+    "vaultwarden": {
+      "description": "A community password manager server compatible with many Bitwarden clients.",
+      "access": "For trusted-LAN testing, open http://<nas-address>:8222. Configure HTTPS before connecting browser or mobile clients."
+    }
+  }
+}

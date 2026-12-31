@@ -1,0 +1,187 @@
+.documentation-page {
+	max-width: 100%;
+}
+
+.documentation-tabs {
+	display: flex;
+	gap: 0.5rem;
+	margin: 1.5rem 0;
+	border-bottom: 1px solid var(--border);
+}
+
+.documentation-tabs button {
+	margin-bottom: -1px;
+	border-radius: 4px 4px 0 0;
+	color: #263746;
+	background: #fff;
+}
+
+.documentation-tabs button[aria-selected="true"] {
+	border-bottom: 3px solid #263746;
+}
+
+.documentation-panel,
+.documentation-sidebar,
+.service-documentation {
+	padding: 1.2rem;
+	border: 1px solid var(--border);
+	border-radius: 5px;
+}
+
+.recommendation-list {
+	padding-left: 1.5rem;
+}
+
+.recommendation-list li {
+	margin-bottom: 0.85rem;
+}
+
+.recommendation-list li p {
+	margin: 0.15rem 0 0;
+	color: var(--text-muted);
+}
+
+.documentation-service-link {
+	min-height: auto;
+	padding: 0;
+	border: 0;
+	color: #17588c;
+	background: transparent;
+	font-weight: 700;
+	text-align: left;
+	text-decoration: underline;
+}
+
+.documentation-service-link:hover:not(:disabled) {
+	color: #0c3b61;
+	background: transparent;
+}
+
+.documentation-callout {
+	margin-top: 1.5rem;
+	padding: 1rem;
+	border-left: 4px solid #a56a13;
+	background: #fff8e9;
+}
+
+.documentation-callout h3,
+.documentation-callout p {
+	margin-bottom: 0.4rem;
+}
+
+.documentation-layout {
+	display: grid;
+	grid-template-columns: minmax(210px, 270px) minmax(0, 1fr);
+	align-items: start;
+	gap: 1rem;
+}
+
+.documentation-sidebar {
+	position: sticky;
+	top: 1rem;
+	max-height: calc(100vh - 2rem);
+	overflow: auto;
+}
+
+.documentation-sidebar h2 {
+	margin-bottom: 0.75rem;
+}
+
+.documentation-sidebar details {
+	padding: 0.4rem 0;
+	border-top: 1px solid var(--border);
+}
+
+.documentation-sidebar summary {
+	cursor: pointer;
+	font-weight: 650;
+}
+
+.documentation-sidebar ul {
+	margin: 0.4rem 0 0;
+	padding-left: 1.2rem;
+}
+
+.documentation-sidebar li {
+	margin: 0.25rem 0;
+	font-size: 0.9rem;
+}
+
+.documentation-sidebar a,
+.documentation-links a {
+	color: #17588c;
+}
+
+.documentation-guides {
+	min-width: 0;
+}
+
+.service-documentation {
+	margin-bottom: 1rem;
+	scroll-margin-top: 1rem;
+}
+
+.service-documentation h2 {
+	margin-bottom: 0.25rem;
+}
+
+.documentation-section {
+	padding-top: 0.8rem;
+	border-top: 1px solid var(--border);
+	scroll-margin-top: 1rem;
+}
+
+.documentation-section h3 {
+	margin-bottom: 0.5rem;
+}
+
+.documentation-section p,
+.documentation-section li {
+	line-height: 1.55;
+}
+
+.documentation-section ul {
+	padding-left: 1.3rem;
+}
+
+.documentation-section code {
+	padding: 0.1rem 0.25rem;
+	border-radius: 3px;
+	background: var(--surface-muted);
+	font-size: 0.9em;
+}
+
+.documentation-code {
+	max-width: 100%;
+	overflow-x: auto;
+	margin: 0.75rem 0 1rem;
+	padding: 0.85rem;
+	border: 1px solid var(--border);
+	border-radius: 4px;
+	background: var(--surface-muted);
+	font: 0.88rem/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+	white-space: pre;
+}
+
+.nas-guide-section {
+	scroll-margin-top: 5.5rem;
+}
+
+.nas-guide-intro {
+	scroll-margin-top: 5.5rem;
+}
+
+.documentation-links {
+	margin-bottom: 0.5rem;
+}
+
+@media (max-width: 760px) {
+	.documentation-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.documentation-sidebar {
+		position: static;
+		max-height: none;
+	}
+}
