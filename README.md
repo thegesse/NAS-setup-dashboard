@@ -9,6 +9,15 @@ Crow Server Setup is a local dashboard for configuring and managing services on 
 
 These links provide source code after the `master` branch is pushed to GitHub. There is no prebuilt installer or release binary yet.
 
+## Quick start
+
+After downloading the source and installing the prerequisites for your system, you can run the included installer directly from the project root:
+
+- Linux: `./install-linux.sh`
+- Windows PowerShell: `./install-windows.ps1`
+
+The Linux script installs UI dependencies, configures `crow-server-setup.local`, builds the dashboard, and starts it. The Windows script checks its prerequisites, configures the hostname, installs UI dependencies, and attempts the native build and launch; that path still needs verification. Open <http://crow-server-setup.local> on the same computer after the server starts.
+
 ## Requirements
 
 ### Linux
