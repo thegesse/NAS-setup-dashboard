@@ -13,8 +13,18 @@ These links provide source code after the `master` branch is pushed to GitHub. T
 
 After downloading the source and installing the prerequisites for your system, you can run the included installer directly from the project root:
 
-- Linux: `./install-linux.sh`
-- Windows PowerShell: `./install-windows.ps1`
+- Linux: make the script executable once, then run it:
+
+  ```sh
+  chmod +x ./install-linux.sh
+  ./install-linux.sh
+  ```
+
+- Windows PowerShell: there is no `chmod` step. Run the script with a process-scoped execution-policy bypass:
+
+  ```powershell
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install-windows.ps1
+  ```
 
 The Linux script installs UI dependencies, configures `crow-server-setup.local`, builds the dashboard, and starts it. The Windows script checks its prerequisites, configures the hostname, installs UI dependencies, and attempts the native build and launch; that path still needs verification. Open <http://crow-server-setup.local> on the same computer after the server starts.
 
